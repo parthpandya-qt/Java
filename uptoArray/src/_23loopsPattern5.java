@@ -1,0 +1,16 @@
+class _23loopsPattern5{
+    public static void main(String[] args) {
+        int n=5;
+        int count = 5;
+        for(int i = 1; i <= n; i++){
+            for(int j = 1; j <= n; j++){
+               if(j+i>n){
+                   System.out.print("* ");// print in same line
+               }else{
+                   System.out.print("  ");
+               }
+            }
+            System.out.println(" ");      // move to next line AFTER row
+        }
+    }
+}
