@@ -1,6 +1,6 @@
 class threadMethod extends Thread {
     public threadMethod(String name){
-        super(name);
+        super(name);         // setting name to thread
         setPriority(Thread.MIN_PRIORITY+3);
     }
     public void run(){

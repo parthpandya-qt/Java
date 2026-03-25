@@ -21,6 +21,11 @@ class _08Daemon {
 //            System.out.println(e);
 //        }
 //
+        try {
+            t.join(1000);   // wait 1 second for thread t
+        } catch (InterruptedException e) {
+            System.out.println(e);
+        }
         int j =1;
         while(true){
             System.out.println(j+"world");
