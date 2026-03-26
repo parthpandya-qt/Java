@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/AfterAnnotations/AfterAnnotations.iml" filepath="$PROJECT_DIR$/AfterAnnotations/AfterAnnotations.iml" />
+      <module fileurl="file://$PROJECT_DIR$/AfterArray/AfterArray.iml" filepath="$PROJECT_DIR$/AfterArray/AfterArray.iml" />
+      <module fileurl="file://$PROJECT_DIR$/AfterSingletonclasses/AfterSingletonclasses.iml" filepath="$PROJECT_DIR$/AfterSingletonclasses/AfterSingletonclasses.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Aftersynchronisation/Aftersynchronisation.iml" filepath="$PROJECT_DIR$/Aftersynchronisation/Aftersynchronisation.iml" />
+      <module fileurl="file://$PROJECT_DIR$/afterLangPackage/afterLangPackage.iml" filepath="$PROJECT_DIR$/afterLangPackage/afterLangPackage.iml" />
+      <module fileurl="file://$PROJECT_DIR$/afterPackages/afterPackages.iml" filepath="$PROJECT_DIR$/afterPackages/afterPackages.iml" />
+      <module fileurl="file://$PROJECT_DIR$/fromInterfaces/fromInterfaces.iml" filepath="$PROJECT_DIR$/fromInterfaces/fromInterfaces.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/normal.iml" filepath="$PROJECT_DIR$/.idea/normal.iml" />
+      <module fileurl="file://$PROJECT_DIR$/uptoArray1/uptoArray.iml" filepath="$PROJECT_DIR$/uptoArray1/uptoArray.iml" />
+    </modules>
+  </component>
+</project>

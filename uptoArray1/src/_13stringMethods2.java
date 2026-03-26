@@ -12,7 +12,7 @@ class _13stringMethods2{
 
         System.out.println(c.compareTo(d));   //compare dictionary wise  P = 80  A = 65  80 - 65 = 15
 
-        String p = "Parth Pandya";
+        String p = "Parth";
         String q = "parth";
         System.out.println(p.equalsIgnoreCase(q));
         System.out.println(p.contains("Pan"));

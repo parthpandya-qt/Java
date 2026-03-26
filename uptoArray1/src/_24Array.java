@@ -8,7 +8,7 @@ class _24Array{
         for(int i = B.length-1;i>=0;i--){
             System.out.print(B[i]+" ");
         }
-        for(int i:B){
+        for(int i:B){   // for each loop
             System.out.print(i+" ");
         }
 

@@ -5,7 +5,7 @@ class _02PassingMethodsAsParameter{
         A[index]=value;
     }
     static void update2(int x){
-        x=20;
+        x=40;
     }
     public static void main(String[] args) {
         int B[] = {1,2,3,4,5};

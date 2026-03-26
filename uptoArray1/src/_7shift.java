@@ -12,7 +12,7 @@ class _7shift{
         // signed number
         int p=-0b1010;   //-10
         int q = p>>2; //output -3
-        int r = p<<2; //output 40
+        int r = p<<2; //output -40
         int s = p>>>1; //output  very large number
         System.out.println(q);
         System.out.println(r);

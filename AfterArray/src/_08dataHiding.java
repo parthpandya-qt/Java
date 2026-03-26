@@ -1,6 +1,6 @@
 class rectangle{
-    float Length;
-    float Width;
+    private float Length;
+    private float Width;
 
     public float getLength(){
         return Length;
