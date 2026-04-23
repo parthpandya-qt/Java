@@ -4,13 +4,13 @@ class cylender{
 
     public float getRadius(){
         return radius;
-    }
+    } //getter method
     public float getHeight(){
         return height;
     }
     public void setRadius(float r){
         radius=r;
-    }
+    } //setter method
     public void setHeight(float h){
         radius=h;
     }

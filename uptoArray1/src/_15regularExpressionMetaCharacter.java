@@ -3,7 +3,7 @@ class _15regularExpressionMetaCharacter {
         String a = "a";
         String b = "1";
 
-        System.out.println(a.matches("\\w"));  //true
+        System.out.println(a.matches("\\w"));  //true   alphabet or digit
         System.out.println(b.matches("\\d"));  //true
         System.out.println(b.matches("\\D"));  //false
 

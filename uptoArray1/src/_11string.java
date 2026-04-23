@@ -1,4 +1,4 @@
-class _11string{
+ class _11string{
     public static void main(String[] args) {
             String p = "Parth Pandya"; // new object is created inside the pool whose reference is p
             String q = "Parth Pandya"; //  no new object is created because it is same as previous so the reference to this is same as previous

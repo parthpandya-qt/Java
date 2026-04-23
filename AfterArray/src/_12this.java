@@ -14,6 +14,7 @@ class rectangle5{
 }
 class _this{
     public static void main(){
-
+        rectangle5 r1=new rectangle5(10,20);
+        r1.display();
     }
 }

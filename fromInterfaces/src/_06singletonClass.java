@@ -3,7 +3,7 @@ class singletonClass1{
     private float coffeeQty;
     private float waterQty;
     private float sugarQty;
-    private static singletonClass1 my = null;
+    private static singletonClass1 my = null;   //private static instance variable
     private singletonClass1() {
         milkQty = 100.0f;
         coffeeQty = 100.0f;
@@ -30,8 +30,6 @@ class singletonClass1{
         return my;
     }
 }
-
-
 class _06singletonClass1{
     public static void main(String[] args) {
         singletonClass1 my1 = singletonClass1.getInstance();

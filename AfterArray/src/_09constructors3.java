@@ -1,5 +1,5 @@
 class subject{
-    private String roll;
+
     private float maxScore;
     private float obtainedScore;
     private String name;

@@ -5,13 +5,13 @@ interface test5{
 
     static void  message4(){
         System.out.println("Hello World");
-    };
+    };   //this are concrete
 
 
     private void message6(){
         System.out.println("this is private method in the interface");
     }
-    default void message5(){
+    default void message5(){     // you can not call it using dot oprator with the help of interface name but you can call it with the help of object reference variable
         System.out.println("This is a default method in the interface");
         message6();
     }

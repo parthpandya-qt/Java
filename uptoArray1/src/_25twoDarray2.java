@@ -18,11 +18,11 @@ class _23twoDarray2{
 //        }
 
 
-        //++++++++++++++++++++ Matrix multiplicatio
+        //++++++++++++++++++++ Matrix multiplication
         for(int i=0;i<A.length;i++){
             for(int j=0;j<A[i].length;j++){
                 for(int k=0;k<A[0].length;k++){
-                    C[i][j]=A[i][k]*A[k][j];
+                    C[i][j]=A[i][k]*B[k][j];
                 }
             }
         }

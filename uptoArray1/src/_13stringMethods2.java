@@ -8,7 +8,7 @@ class _13stringMethods2{
         System.out.println(a==c);   //false
 
         System.out.println(a.equals(b));   //true
-        System.out.println(a.equals(c));    //true
+        System.out.println(a.equals(c));    //true  used to compare reference
 
         System.out.println(c.compareTo(d));   //compare dictionary wise  P = 80  A = 65  80 - 65 = 15
 

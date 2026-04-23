@@ -1,8 +1,8 @@
-interface Test{
+interface Test6{
     void meth1();
     void meth2();
 }
-class myClass implements Test{
+class myClass implements Test6{
     @Override
     public void meth1() {
         System.out.println("meth1 of myClass");
@@ -19,7 +19,7 @@ class myClass implements Test{
 
 class _01interfaces {
     public static void main(String[] args) {
-        Test test = new myClass();
+        Test6 test = new myClass();
         test.meth1();
         test.meth2();
         // test.meth3(); // This will cause a compile-time error because meth3() is not defined in the Test interface

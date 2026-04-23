@@ -18,7 +18,7 @@ class _02innerClassesnested{
         outerclass obj1=new outerclass();
         obj1.outerDisplay();
 
-        outerclass.innerclass inner =new outerclass().new innerclass(); //directly creating the object o sinner class
+        outerclass.innerclass inner =new outerclass().new innerclass(); //directly creating the object of inner class
         inner.innerDisplay();
     }
 }

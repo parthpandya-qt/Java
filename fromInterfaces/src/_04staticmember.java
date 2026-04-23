@@ -17,9 +17,6 @@ class staticKeyword{
         }
     }
 }
-
-
-
 class _04staticmember{
     public static void main(String[] args) {
     System.out.println(staticKeyword.price);

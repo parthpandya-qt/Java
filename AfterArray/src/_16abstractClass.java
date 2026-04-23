@@ -8,7 +8,7 @@ abstract class Animal{
 class monkey extends Animal{
   @Override
   public void legs(){
-        System.out.println("monkey has 2 legs");
+        System.out.println("monkey have two legs");
     }
 }
 class _16abstractClass {
